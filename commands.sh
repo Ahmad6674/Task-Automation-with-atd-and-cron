@@ -5,7 +5,7 @@ rpm -q at
 sudo systemctl status atd
 
 # Task 2: Schedule one-time job
-echo 'date >> /tmp/at-test.txt' | at now + 2 minutes
+echo 'date >> /tmp/at-test. txt; uptime >> /tmp/at-test. txt; uname -a >> /tmp/at-test. txt' | at now + 2 minutes
 
 # Task 3: Check pending jobs
 atq
